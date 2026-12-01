@@ -24,9 +24,9 @@
   gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
 })();
 </script>
-  <script type="module" crossorigin src="./assets/main-CY9HzvYZ.js"></script>
+  <script type="module" crossorigin src="./assets/main-mMOv1jfU.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/gl-CQ1VO_Pu.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-DtpTXSIT.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-C_4Hi3Lr.css">
 </head>
 <body>
 <main id="stage"><canvas id="gl"></canvas><canvas id="wind"></canvas><canvas id="face" aria-label="ساعة الخريطة"></canvas></main>
@@ -177,8 +177,9 @@
     <label><input type="checkbox" id="tSaver" /> <span data-en="Battery saver (lower frame rate, no animation)">توفير البطارية (إطارات أقل وبلا حركة)</span></label>
   </div>
   <details id="shadowTool" class="tool">
-    <summary><span data-en="🧍 Shadow tool & Asr">🧍 أداة الظل ووقت العصر</span> <span class="pro">Pro</span></summary>
-    <div class="row"><label class="lbl" for="shH" data-en="Object height (m)">طول الشاخص (م)</label><input id="shH" type="number" min="0.1" max="500" step="0.1" value="1.7" /></div>
+    <summary><span data-en="▮ Shadow tool & Asr">▮ أداة الظل ووقت العصر</span> <span class="pro">Pro</span></summary>
+    <div class="row"><label class="lbl" for="shH" data-en="Object height (m)">طول الشاخص (م)</label><input id="shH" type="number" min="0.1" max="500" step="0.1" value="1.7" />
+      <label class="sh-live" for="shLive"><input id="shLive" type="checkbox" checked /> <span data-en="Live (follows the clock)">مباشر (يتبع الوقت)</span></label></div>
     <div id="shOut" class="sh-out"></div>
   </details>
   <div id="info" class="info"></div>
@@ -204,6 +205,13 @@
       <div class="row">
         <button id="accOutBtn" class="chip" data-en="Sign out">تسجيل الخروج</button>
         <button id="accDelete" class="chip danger" data-en="Delete account">حذف الحساب</button>
+      </div>
+    </div>
+    <div id="webStore" class="web-store">
+      <div class="muted" data-en="Malakoot Pro is sold as an in-app purchase on the App Store and Google Play. Sign in with the same account after installing to unlock Pro here too.">ملكوت Pro يُشترى من داخل التطبيق على App Store وGoogle Play. سجّل الدخول بنفس الحساب بعد التثبيت لتفعيل Pro هنا أيضاً.</div>
+      <div class="store-row">
+        <a class="store-badge" href="https://apps.apple.com/app/id6840703412" rel="noopener" target="_blank"><img src="./store-badges/app-store-ar.svg" alt="App Store" width="150" height="50" data-badge="as" /></a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=info.malakoot.clock" rel="noopener" target="_blank"><img src="./store-badges/google-play-ar.png" alt="Google Play" width="168" height="65" data-badge="gp" /></a>
       </div>
     </div>
     <div id="accBuy" class="hidden">
