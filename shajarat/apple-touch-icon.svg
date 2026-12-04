@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="b" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#17304A"/><stop offset="1" stop-color="#0B1622"/></radialGradient></defs><rect width="200" height="200" rx="0" fill="url(#b)"/><g transform="translate(20.00 20.00) scale(0.8)"><path d="M100.00,4.00 L128.12,32.12 L167.88,32.12 L167.88,71.88 L196.00,100.00 L167.88,128.12 L167.88,167.88 L128.12,167.88 L100.00,196.00 L71.88,167.88 L32.12,167.88 L32.12,128.12 L4.00,100.00 L32.12,71.88 L32.12,32.12 L71.88,32.12Z" fill="none" stroke="#C9A55A" stroke-width="3.0" stroke-linejoin="miter"/>
+<path d="M93.5,152 C96,128 97,98 98.2,58 L101.8,58 C103,98 104,128 106.5,152 Z" fill="#C9A55A"/>
+<path d="M100,136 Q124,133 146,108" fill="none" stroke="#C9A55A" stroke-width="7" stroke-linecap="round"/>
+<path d="M100,136 Q76,133 54,108" fill="none" stroke="#C9A55A" stroke-width="7" stroke-linecap="round"/>
+<path d="M100,116 Q120,112 138,84" fill="none" stroke="#C9A55A" stroke-width="6.5" stroke-linecap="round"/>
+<path d="M100,116 Q80,112 62,84" fill="none" stroke="#C9A55A" stroke-width="6.5" stroke-linecap="round"/>
+<path d="M100,96 Q114,92 126,64" fill="none" stroke="#C9A55A" stroke-width="6" stroke-linecap="round"/>
+<path d="M100,96 Q86,92 74,64" fill="none" stroke="#C9A55A" stroke-width="6" stroke-linecap="round"/>
+<circle cx="146" cy="108" r="9" fill="#E3C98A"/>
+<circle cx="54" cy="108" r="9" fill="#E3C98A"/>
+<circle cx="138" cy="84" r="9" fill="#E3C98A"/>
+<circle cx="62" cy="84" r="9" fill="#E3C98A"/>
+<circle cx="126" cy="64" r="9" fill="#E3C98A"/>
+<circle cx="74" cy="64" r="9" fill="#E3C98A"/>
+<circle cx="100" cy="44" r="12.15" fill="#E3C98A"/>
+<line x1="50" y1="152" x2="150" y2="152" stroke="#C9A55A" stroke-width="5" stroke-linecap="round"/>
+<path d="M100,152 L100,172" fill="none" stroke="#C9A55A" stroke-width="5" stroke-linecap="round"/>
+<path d="M100,152 Q98,164 82,168" fill="none" stroke="#C9A55A" stroke-width="5" stroke-linecap="round"/>
+<path d="M100,152 Q102,164 118,168" fill="none" stroke="#C9A55A" stroke-width="5" stroke-linecap="round"/></g></svg>

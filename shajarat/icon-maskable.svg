@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="b" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#17304A"/><stop offset="1" stop-color="#0B1622"/></radialGradient></defs><rect width="200" height="200" rx="0" fill="url(#b)"/><g transform="translate(40.00 40.00) scale(0.6)"><path d="M100.00,4.00 L128.12,32.12 L167.88,32.12 L167.88,71.88 L196.00,100.00 L167.88,128.12 L167.88,167.88 L128.12,167.88 L100.00,196.00 L71.88,167.88 L32.12,167.88 L32.12,128.12 L4.00,100.00 L32.12,71.88 L32.12,32.12 L71.88,32.12Z" fill="none" stroke="#C9A55A" stroke-width="3.0" stroke-linejoin="miter"/>
+<path d="M100.00,11.00 L126.07,37.07 L162.93,37.07 L162.93,73.93 L189.00,100.00 L162.93,126.07 L162.93,162.93 L126.07,162.93 L100.00,189.00 L73.93,162.93 L37.07,162.93 L37.07,126.07 L11.00,100.00 L37.07,73.93 L37.07,37.07 L73.93,37.07Z" fill="none" stroke="#C9A55A" stroke-width="1.0" opacity=".8"/>
+<circle cx="100" cy="100" r="78" fill="none" stroke="#C9A55A" stroke-width="1.0" opacity=".8"/>
+<path d="M93.5,152 C96,128 97,98 98.2,58 L101.8,58 C103,98 104,128 106.5,152 Z" fill="#C9A55A"/>
+<path d="M100,136 Q124,133 146,108" fill="none" stroke="#C9A55A" stroke-width="5" stroke-linecap="round"/>
+<path d="M100,136 Q76,133 54,108" fill="none" stroke="#C9A55A" stroke-width="5" stroke-linecap="round"/>
+<path d="M100,116 Q120,112 138,84" fill="none" stroke="#C9A55A" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M100,116 Q80,112 62,84" fill="none" stroke="#C9A55A" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M100,96 Q114,92 126,64" fill="none" stroke="#C9A55A" stroke-width="3.8" stroke-linecap="round"/>
+<path d="M100,96 Q86,92 74,64" fill="none" stroke="#C9A55A" stroke-width="3.8" stroke-linecap="round"/>
+<path d="M124.00,128.00 Q129.15,122.97 126.26,115.20 Q120.88,121.51 124.00,128.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M76.00,128.00 Q79.12,121.51 73.74,115.20 Q70.85,122.97 76.00,128.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M118.00,107.00 Q122.69,101.54 119.13,94.05 Q114.33,100.81 118.00,107.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M82.00,107.00 Q85.67,100.81 80.87,94.05 Q77.31,101.54 82.00,107.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M111.00,88.00 Q115.40,82.30 111.45,75.01 Q107.01,82.01 111.00,88.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M89.00,88.00 Q92.99,82.01 88.55,75.01 Q84.60,82.30 89.00,88.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M134.00,124.00 Q140.93,125.95 146.22,119.55 Q138.06,118.05 134.00,124.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M66.00,124.00 Q61.94,118.05 53.78,119.55 Q59.07,125.95 66.00,124.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M128.00,101.00 Q135.08,102.33 139.78,95.51 Q131.53,94.72 128.00,101.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M72.00,101.00 Q68.47,94.72 60.22,95.51 Q64.92,102.33 72.00,101.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M119.00,79.00 Q126.20,79.09 129.65,71.54 Q121.38,72.20 119.00,79.00Z" fill="#C9A55A" opacity=".9"/>
+<path d="M81.00,79.00 Q78.62,72.20 70.35,71.54 Q73.80,79.09 81.00,79.00Z" fill="#C9A55A" opacity=".9"/>
+<circle cx="146" cy="108" r="6.2" fill="#E3C98A"/>
+<circle cx="54" cy="108" r="6.2" fill="#E3C98A"/>
+<circle cx="138" cy="84" r="6.2" fill="#E3C98A"/>
+<circle cx="62" cy="84" r="6.2" fill="#E3C98A"/>
+<circle cx="126" cy="64" r="6.2" fill="#E3C98A"/>
+<circle cx="74" cy="64" r="6.2" fill="#E3C98A"/>
+<circle cx="100" cy="44" r="8.37" fill="#E3C98A"/>
+<line x1="58" y1="152" x2="142" y2="152" stroke="#C9A55A" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M100,152 L100,176" fill="none" stroke="#C9A55A" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M100,152 Q99,164 84,172" fill="none" stroke="#C9A55A" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M100,152 Q101,164 116,172" fill="none" stroke="#C9A55A" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M98,152 Q92,158 74,160" fill="none" stroke="#C9A55A" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M102,152 Q108,158 126,160" fill="none" stroke="#C9A55A" stroke-width="2.4" stroke-linecap="round"/></g></svg>
