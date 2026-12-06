@@ -4,7 +4,21 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#000000" />
-<title>ساعة الأرض</title>
+<title>ملكوت Malakoot — ساعة الأرض المسطحة على خريطة جليسون | Flat Earth Gleason Clock</title>
+<meta name="description" content="ساعة على خريطة جليسون للأرض المسطحة: الشمس والقمر والليل والنهار مباشرة، مع مواقيت الصلاة والقبلة. A live flat earth clock on the Gleason map with sun, moon, prayer times and qibla." />
+<link rel="canonical" href="https://clock.malakoot.info/" />
+<link rel="alternate" hreflang="ar" href="https://clock.malakoot.info/app/" />
+<link rel="alternate" hreflang="en" href="https://clock.malakoot.info/app/en/" />
+<link rel="alternate" hreflang="x-default" href="https://clock.malakoot.info/" />
+<meta name="apple-itunes-app" content="app-id=6840703412" />
+<meta property="og:type" content="website" /><meta property="og:site_name" content="ملكوت Malakoot" />
+<meta property="og:title" content="ملكوت Malakoot — ساعة الأرض المسطحة على خريطة جليسون | Flat Earth Gleason Clock" /><meta property="og:description" content="ساعة على خريطة جليسون للأرض المسطحة: الشمس والقمر والليل والنهار مباشرة، مع مواقيت الصلاة والقبلة. A live flat earth clock on the Gleason map with sun, moon, prayer times and qibla." />
+<meta property="og:url" content="https://clock.malakoot.info/" /><meta property="og:image" content="https://clock.malakoot.info/x/card.jpg" />
+<meta property="og:image:width" content="1200" /><meta property="og:image:height" content="675" />
+<meta property="og:locale" content="ar_SA" /><meta property="og:locale:alternate" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="ملكوت Malakoot — ساعة الأرض المسطحة على خريطة جليسون | Flat Earth Gleason Clock" />
+<meta name="twitter:description" content="ساعة على خريطة جليسون للأرض المسطحة: الشمس والقمر والليل والنهار مباشرة، مع مواقيت الصلاة والقبلة. A live flat earth clock on the Gleason map with sun, moon, prayer times and qibla." /><meta name="twitter:image" content="https://clock.malakoot.info/x/card.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ملكوت Malakoot", "alternateName": ["Malakoot Flat Earth Clock", "ساعة الأرض المسطحة"], "url": "https://clock.malakoot.info/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "inLanguage": ["ar", "en"], "description": "ساعة على خريطة جليسون للأرض المسطحة: الشمس والقمر والليل والنهار مباشرة، مع مواقيت الصلاة والقبلة. A live flat earth clock on the Gleason map with sun, moon, prayer times and qibla.", "image": "https://clock.malakoot.info/icon-512.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "SAR"}, "publisher": {"@type": "Organization", "name": "Malakoot ملكوت", "url": "https://clock.malakoot.info/"}, "sameAs": ["https://apps.apple.com/sa/app/id6840703412", "https://clock.malakoot.info/app/", "https://clock.malakoot.info/app/en/"]}</script>
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -25,11 +39,12 @@
   gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
 })();
 </script>
-  <script type="module" crossorigin src="./assets/main-mMOv1jfU.js"></script>
+  <script type="module" crossorigin src="./assets/main-DMxhJZxl.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/gl-CQ1VO_Pu.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-C_4Hi3Lr.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-D5x9fn_o.css">
 </head>
 <body>
+<noscript><p style="color:#fff;padding:16px">ملكوت Malakoot: ساعة على خريطة جليسون للأرض المسطحة مع مواقيت الصلاة والقبلة. تحتاج جافاسكربت. <a href="app/" style="color:#7fb6e6">صفحة التطبيق</a> · Malakoot: a flat earth clock on the Gleason map with prayer times and qibla (needs JavaScript). <a href="app/en/" style="color:#7fb6e6">App page</a></p></noscript>
 <main id="stage"><canvas id="gl"></canvas><canvas id="wind"></canvas><canvas id="face" aria-label="ساعة الخريطة"></canvas></main>
 <button id="qiblaBtn" class="fab qb hidden" title="بوصلة القبلة" aria-label="Qibla compass">🧭</button>
 <button id="zoomReset" class="fab zr hidden" title="العودة إلى عرض المملكة" aria-label="العودة إلى عرض المملكة">⤢</button>
@@ -38,7 +53,7 @@
 <div id="hilalLegend" class="legend hl hidden"></div>
 <button id="langBtn" class="fab lang" title="English / العربية" aria-label="English / العربية">EN</button>
 <div id="legend" class="legend hidden"><div class="bar"></div><div class="ticks"><span>-40</span><span>-20</span><span>0</span><span>20</span><span>40°</span></div></div>
-<footer id="footer" class="footer"><span data-en="Intellectual property rights © 2027 Malakoot, Saudi Arabia (Ablaj)">الحقوق الملكية الفكرية تعود لشركة ملكوت 2027 السعودية (أبلج Ablaj)</span> · <a href="privacy.html" data-en="Privacy">الخصوصية</a> · <a href="about.html" data-en="About">حول</a> · <a href="pricing.html" data-en="Pricing">الأسعار</a> · <a href="refund.html" data-en="Refunds">الاسترداد</a> · <a href="terms.html" data-en="Terms">الشروط</a> · <a href="contact.html" data-en="Contact">تواصل</a> · <a href="delete-account.html" data-en="Delete account">حذف الحساب</a></footer>
+<footer id="footer" class="footer"><span data-en="Intellectual property rights © 2027 Malakoot, Saudi Arabia (Ablaj)">الحقوق الملكية الفكرية تعود لشركة ملكوت 2027 السعودية (أبلج Ablaj)</span> · <a href="privacy.html" data-en="Privacy">الخصوصية</a> · <a href="about.html" data-en="About">حول</a> · <a href="app/" data-en="iPhone app">التطبيق</a> · <a href="pricing.html" data-en="Pricing">الأسعار</a> · <a href="refund.html" data-en="Refunds">الاسترداد</a> · <a href="terms.html" data-en="Terms">الشروط</a> · <a href="contact.html" data-en="Contact">تواصل</a> · <a href="delete-account.html" data-en="Delete account">حذف الحساب</a></footer>
 
 <button id="menuBtn" class="fab" title="الإعدادات" aria-label="الإعدادات">☰</button>
 <div id="searchWrap" class="search-wrap">
@@ -190,6 +205,7 @@
 <details id="acc" class="acc" open>
     <summary><span data-en="👤 Account & sync">👤 الحساب والمزامنة</span> <span id="accBadge" class="muted"></span></summary>
     <div id="accOut">
+      <button id="accApple" class="abtn hidden" type="button"><svg class="amark" viewBox="0 0 14 18" width="16" height="18" aria-hidden="true"><path fill="currentColor" d="M10.85 4.7c.62-.75 1.04-1.8 0.92-2.85-1 .04-2.2.67-2.9 1.5-.64.75-1.2 1.82-1.05 2.88 1.1.09 2.23-.56 3.03-1.53zM13.5 13.15c-.25 1.15-.58 2.08-1.05 2.88-.64 1.08-1.2 1.93-2.05 1.93-.85 0-1.12-.54-2.1-.54-.97 0-1.3.56-2.12.56-.85 0-1.5-.93-2.15-2.02C2.7 14.24 2 11.9 2 9.7c0-2.03 1.07-3.1 2.85-3.1.8 0 1.48.56 2.1.56.6 0 1.4-.66 2.45-.66.4 0 1.82.04 2.7 1.36-2.37 1.3-1.99 4.7.4 5.29z"/></svg><span data-en="Sign in with Apple">تسجيل الدخول باستخدام Apple</span></button>
       <button id="accGoogle" class="gbtn" type="button"><svg class="gmark" viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span data-en="Continue with Google">الدخول بحساب قوقل</span></button>
       <input id="accUser" type="text" autocomplete="username" maxlength="32" placeholder="اسم المستخدم (للتسجيل)" data-ph-en="Username (for sign-up)" />
       <input id="accEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني" data-ph-en="Email" />
@@ -199,10 +215,21 @@
         <button id="accSignUp" class="chip" data-en="Create account">إنشاء حساب</button>
         <button id="accMagic" class="chip" data-en="✉ Email me a link">✉ رابط دخول بالبريد</button>
       </div>
+      <div class="muted acc-hint" data-en="Already have a Malakoot account? Sign in with the method you used first (Google, Apple or email), then link the other from this tab (Account → Linked sign-in methods). Signing in with a different method can create a separate account without your Pro plan.">لديك حساب في ملكوت؟ سجّل الدخول بالطريقة التي استخدمتها أول مرة (قوقل أو آبل أو البريد)، ثم اربط الطريقة الأخرى من هذا التبويب (الحساب ← طرق الدخول المرتبطة). الدخول بطريقة مختلفة قد ينشئ حساباً منفصلاً بدون خطة Pro.</div>
       <span class="muted" data-en="Optional: the clock works fully without an account. Signing in syncs your settings between devices.">اختياري: تعمل الساعة كاملة بلا حساب. يتيح الدخول مزامنة إعداداتك بين أجهزتك.</span>
     </div>
     <div id="accIn" class="hidden">
       <div id="accWho"></div><div id="accPlan" class="muted"></div><div id="accSync" class="muted"></div>
+      <div id="accNewNote" class="muted acc-hint hidden" data-en="This looks like a new account. If you already had a Malakoot account (with Pro), sign out, sign in with your original method, then link this method from here — your Pro plan stays on the original account.">يبدو أن هذا حساب جديد. إذا كان عندك حساب سابق في ملكوت (فيه Pro) فسجّل الخروج ثم ادخل بطريقتك الأولى واربط هذه الطريقة من هنا — تبقى خطة Pro على حسابك الأصلي.</div>
+      <div id="accLinks" class="acc-links">
+        <div class="promo-h"><span data-en="🔗 Linked sign-in methods">🔗 طرق الدخول المرتبطة</span></div>
+        <div id="accIdents" class="muted"></div>
+        <div class="row">
+          <button id="accLinkApple" class="chip hidden" type="button" data-en="Link Apple account">ربط حساب Apple</button>
+          <button id="accLinkGoogle" class="chip hidden" type="button" data-en="Link Google account">ربط حساب Google</button>
+        </div>
+        <span class="muted" data-en="Link both so you can sign in either way and keep the same account, settings and Pro plan.">اربط الاثنين لتدخل بأي منهما وتبقى نفس الحساب والإعدادات وخطة Pro.</span>
+      </div>
       <div class="row">
         <button id="accOutBtn" class="chip" data-en="Sign out">تسجيل الخروج</button>
         <button id="accDelete" class="chip danger" data-en="Delete account">حذف الحساب</button>
@@ -216,13 +243,16 @@
       </div>
     </div>
     <div id="accBuy" class="hidden">
+      <div class="promo-h"><span data-en="⭐ Malakoot Pro">⭐ ملكوت Pro</span></div>
       <div class="muted" data-en="Malakoot Pro — weather, high zoom, stars, planets, eclipses, shadow tool, calendar ring, widget">ملكوت Pro — الطقس والتكبير العالي والنجوم والكواكب والكسوف وأداة الظل وحلقة التقويم والودجت</div>
       <div class="row">
-        <button class="chip on" data-buy="yearly"><span data-en="Yearly">سنوي</span> · <span class="price">99 SAR</span></button>
-        <button class="chip" data-buy="monthly"><span data-en="Monthly">شهري</span> · <span class="price">12 SAR</span></button>
-        <button class="chip" data-buy="lifetime"><span data-en="Lifetime">مدى الحياة</span> · <span class="price">249 SAR</span></button>
+        <button class="chip on" data-buy="yearly"><span data-en="Yearly">سنوي</span> · <span class="price">99 SAR</span> <span class="per" data-en="/ year">/ سنة</span></button>
+        <button class="chip" data-buy="monthly"><span data-en="Monthly">شهري</span> · <span class="price">12 SAR</span> <span class="per" data-en="/ month">/ شهر</span></button>
+        <button class="chip" data-buy="lifetime"><span data-en="Lifetime">مدى الحياة</span> · <span class="price">249 SAR</span> <span class="per" data-en="one-time">دفعة واحدة</span></button>
         <button id="accRestore" class="chip" data-en="Restore purchases">استعادة المشتريات</button>
       </div>
+      <div class="muted" data-en="Monthly and yearly plans renew automatically until cancelled. Payment is charged to your App Store or Google Play account; cancel any time in your store subscription settings at least 24 hours before renewal. Lifetime is a one-time purchase.">الاشتراك الشهري والسنوي يتجدد تلقائياً حتى تلغيه. يُحاسَب حسابك في App Store أو Google Play، ويمكنك الإلغاء في أي وقت من إعدادات الاشتراكات قبل التجديد بـ 24 ساعة على الأقل. «مدى الحياة» دفعة واحدة.</div>
+      <div class="muted"><a href="./terms.html" target="_blank" rel="noopener" data-en="Terms of use">شروط الاستخدام</a> · <a href="./privacy.html" target="_blank" rel="noopener" data-en="Privacy policy">سياسة الخصوصية</a> · <a href="./refund.html" target="_blank" rel="noopener" data-en="Refund policy">سياسة الاسترداد</a></div>
     </div>
     <div id="promo" class="promo">
       <div class="promo-h"><span data-en="🎁 Have a code?">🎁 لديك كود؟</span> <span id="promoState" class="muted"></span></div>
@@ -261,6 +291,7 @@
       <span id="aWebNote" class="muted" data-en="Background alerts on the web are limited: they are reliable while this page is open and may not arrive when the browser is closed. They will be fully reliable in the store app.">تنبيهات الويب في الخلفية محدودة: تعمل بثبات والصفحة مفتوحة، وقد لا تصل إذا أُغلق المتصفح. وستكون موثوقة تماماً في تطبيق المتجر.</span>
       <span id="aState" class="muted"></span>
       <span id="aDiag" class="muted hidden" style="display:block;font-size:.85em;opacity:.8"></span>
+      <span id="wDiag" class="muted hidden" style="display:block;font-size:.85em;opacity:.8"></span>
     </div>
     <label><input type="checkbox" id="aKaaba" checked /> <span data-en="Sun / Moon over the Kaaba: alert 5 min before (correct your qibla)">تعامد الشمس/القمر على الكعبة: تنبيه قبل ٥ دقائق (لتصحيح القبلة)</span></label>
     <ul id="kaabaList" class="kaaba-list"></ul>
