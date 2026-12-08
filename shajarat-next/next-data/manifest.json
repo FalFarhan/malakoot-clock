@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "people": 6975,
+ "links": 24282,
+ "places": 230,
+ "strings": 20169,
+ "kinds": [
+  "prophet",
+  "sahabi",
+  "tabii",
+  "taba_tabii",
+  "muhaddith",
+  "mufassir",
+  "faqih",
+  "mujaddid",
+  "imam",
+  "scholar",
+  "qari",
+  "malak"
+ ],
+ "disciplines": [
+  {
+   "key": "hadith",
+   "label": "الحديث وعلومه",
+   "color": "#D9B25F"
+  },
+  {
+   "key": "tafsir",
+   "label": "التفسير",
+   "color": "#6FA0D8"
+  },
+  {
+   "key": "qiraat",
+   "label": "القرآن والقراءات",
+   "color": "#A98BD6"
+  },
+  {
+   "key": "fiqh",
+   "label": "الفقه",
+   "color": "#5FB39A"
+  },
+  {
+   "key": "aqidah",
+   "label": "العقيدة",
+   "color": "#E6D8B0"
+  },
+  {
+   "key": "lugha",
+   "label": "اللغة والنحو",
+   "color": "#DD8A63"
+  },
+  {
+   "key": "tarikh",
+   "label": "التاريخ والسير",
+   "color": "#9DB0C2"
+  },
+  {
+   "key": "usul",
+   "label": "أصول الفقه",
+   "color": "#93BE6A"
+  },
+  {
+   "key": "zuhd",
+   "label": "الزهد والرقائق",
+   "color": "#C4B08A"
+  }
+ ],
+ "roles": [
+  "birth",
+  "study",
+  "teach",
+  "residence",
+  "rihla",
+  "death",
+  "burial"
+ ],
+ "linkTypes": [
+  "teacher_student",
+  "sama",
+  "ijaza",
+  "qiraa",
+  "sohba",
+  "lineage",
+  "prophet_succession",
+  "wahy",
+  "prophet_revelation"
+ ],
+ "linkConfidence": [
+  "sure",
+  "likely",
+  "disputed"
+ ],
+ "shardBits": 8,
+ "source": {
+  "generated": "2026-11-10T21:23:10+03:00",
+  "sample": false,
+  "synthetic": false,
+  "source_dir": "/workspace/shajarat-alilm/data/source",
+  "people": 6975,
+  "links": 24282,
+  "details": "details.json",
+  "batches": [
+   "people.json",
+   "links.json"
+  ]
+ }
+}
