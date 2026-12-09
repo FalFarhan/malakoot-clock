@@ -39,7 +39,7 @@
   gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
 })();
 </script>
-  <script type="module" crossorigin src="./assets/main-DMxhJZxl.js"></script>
+  <script type="module" crossorigin src="./assets/main-CS7zOOdj.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/gl-CQ1VO_Pu.js">
   <link rel="stylesheet" crossorigin href="./assets/main-D5x9fn_o.css">
 </head>
@@ -114,6 +114,11 @@
   <div class="row toggles">
     <label><input type="checkbox" id="tRotate" checked /> <span data-en="Home at bottom: orient the map so my meridian points down to the clock">بلدي في الأسفل: توجيه الخريطة ليكون خط طولي نحو الساعة في الأسفل</span></label>
     <label><input type="checkbox" id="tRamadan" checked /> <span data-en="Ramadan mode (imsak & iftar countdown, automatic in Ramadan)">وضع رمضان (عدّاد الإمساك والإفطار، تلقائي في رمضان)</span></label>
+    <label><input type="checkbox" id="tRing" checked /> <span data-en="Show the 24-hour clock ring and time badge (off = map only)">إظهار حلقة الساعة (٢٤ ساعة) وشارة الوقت (إيقافها = الخريطة فقط)</span></label>
+    <div class="sub">
+      <label><input type="checkbox" id="tTicks" checked /> <span data-en="Tick marks between the numerals">أسنان الساعة بين الأرقام</span></label>
+      <label><input type="checkbox" id="tHomeLine" checked /> <span data-en="Line from my city down to the time">الخط من مدينتي إلى الوقت</span></label>
+    </div>
   </div>
   <div class="row">
     <label class="lbl" data-en="Map style">نوع الخريطة</label>
@@ -177,6 +182,7 @@
     <div class="sub">
       <label><input type="checkbox" id="kPlDay" /> <span data-en="Also on the day side">في جهة النهار أيضاً</span></label>
       <label><input type="checkbox" id="kOuter" /> <span data-en="Uranus & Neptune">أورانوس ونبتون</span></label>
+      <label><input type="checkbox" id="kPlNames" checked /> <span data-en="Planet names">أسماء الكواكب</span></label>
     </div>
     <label><input type="checkbox" id="tArabicNum" /> <span data-en="Arabic-Indic digits (١٢٣)">أرقام عربية (١٢٣)</span></label>
     <label><input type="checkbox" id="tWeather" checked /> <span data-en="Weather">الطقس الحي</span> <span class="pro">Pro</span></label>
@@ -250,6 +256,7 @@
         <button class="chip" data-buy="monthly"><span data-en="Monthly">شهري</span> · <span class="price">12 SAR</span> <span class="per" data-en="/ month">/ شهر</span></button>
         <button class="chip" data-buy="lifetime"><span data-en="Lifetime">مدى الحياة</span> · <span class="price">249 SAR</span> <span class="per" data-en="one-time">دفعة واحدة</span></button>
         <button id="accRestore" class="chip" data-en="Restore purchases">استعادة المشتريات</button>
+        <button id="accRedeemApple" class="chip hidden" type="button" data-en="Redeem App Store code">استرداد كود App Store</button>
       </div>
       <div class="muted" data-en="Monthly and yearly plans renew automatically until cancelled. Payment is charged to your App Store or Google Play account; cancel any time in your store subscription settings at least 24 hours before renewal. Lifetime is a one-time purchase.">الاشتراك الشهري والسنوي يتجدد تلقائياً حتى تلغيه. يُحاسَب حسابك في App Store أو Google Play، ويمكنك الإلغاء في أي وقت من إعدادات الاشتراكات قبل التجديد بـ 24 ساعة على الأقل. «مدى الحياة» دفعة واحدة.</div>
       <div class="muted"><a href="./terms.html" target="_blank" rel="noopener" data-en="Terms of use">شروط الاستخدام</a> · <a href="./privacy.html" target="_blank" rel="noopener" data-en="Privacy policy">سياسة الخصوصية</a> · <a href="./refund.html" target="_blank" rel="noopener" data-en="Refund policy">سياسة الاسترداد</a></div>
