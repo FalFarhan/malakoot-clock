@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-B8VdrSTP.js","./main-Da32Ln6d.js","./gl-CQ1VO_Pu.js","./main-cxjWMBTK.css"])))=>i.map(i=>d[i]);
+import{p as e,u as t}from"./main-Da32Ln6d.js";var n=e(`Browser`,{web:()=>t(()=>import(`./web-B8VdrSTP.js`).then(e=>new e.BrowserWeb),__vite__mapDeps([0,1,2,3]),import.meta.url)});export{n as Browser};
