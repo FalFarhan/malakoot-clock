@@ -1,4 +1,4 @@
-import{S as e,i as t,r as n}from"./main-BOyMYO6P.js";import{i as r,t as i}from"./native-DfvgxAu9.js";var a=`https://play.google.com/store/apps/details?id=info.malakoot.clock`,o=`https://apps.apple.com/app/id6840703412`,s=e=>`<div class="store-badges">
+import{a as e,o as t,w as n}from"./main-CbabWivI.js";import{i as r,t as i}from"./native-BoegehxT.js";var a=`https://play.google.com/store/apps/details?id=info.malakoot.clock`,o=`https://apps.apple.com/app/id6840703412`,s=e=>`<div class="store-badges">
   <p class="store-note">${e?`Malakoot Pro is available as an in-app purchase on the App Store and Google Play. Sign in with the same account in the app and on the web to unlock Pro everywhere. Promo codes and granted accounts still work.`:`ملكوت Pro متاح كشراء داخل التطبيق على App Store وGoogle Play. سجّل الدخول بنفس الحساب في التطبيق وعلى الويب لتفعيل Pro في كل مكان. أكواد الإهداء والحسابات الممنوحة ما زالت تعمل.`}</p>
   <div class="store-row">
     <a class="store-badge" href="${o}" rel="noopener" target="_blank">
@@ -8,13 +8,13 @@ import{S as e,i as t,r as n}from"./main-BOyMYO6P.js";import{i as r,t as i}from".
       <img src="./store-badges/google-play-${e?`en`:`ar`}.png" alt="${e?`Get it on Google Play`:`حمّله من Google Play`}" width="168" height="65" />
     </a>
   </div>
-</div>`,c=(t,n)=>e()?n:t;function l(a){document.getElementById(`upsell`)?.remove();let o=document.createElement(`div`);o.id=`upsell`,o.className=`upsell-wrap`,o.innerHTML=`<section class="upsell glass" role="dialog" aria-modal="true">
+</div>`,c=(e,t)=>n()?t:e;function l(a){document.getElementById(`upsell`)?.remove();let o=document.createElement(`div`);o.id=`upsell`,o.className=`upsell-wrap`,o.innerHTML=`<section class="upsell glass" role="dialog" aria-modal="true">
     <div class="up-lock">🔒</div>
     <div class="up-h">${a?`${c(a.ar,a.en)} — `:``}${c(`ميزة Pro`,`a Pro feature`)}</div>
     <p class="up-p">${c(`مزايا ملكوت Pro: التكبير العالي، الخريطة النجمية، الكواكب، الكسوف، أداة الظل، حلقة التقويم، والودجت. الطقس والقبلة (الخط والدرجة والبوصلة) مجانيان دائماً.`,`Malakoot Pro: high zoom, star chart, planets, eclipses, shadow tool, calendar ring and the widget. Weather and qibla (line, degree and compass) are always free.`)}</p>
-    ${r()?``:s(e())}
+    ${r()?``:s(n())}
     <div class="row up-row">
       <button class="chip on" type="button" data-up="buy">${i()?c(`اختر خطة Pro`,`Choose a Pro plan`):c(`اشترك في Pro من التطبيق`,`Get Pro in the app`)}</button>
       <button class="chip" type="button" data-up="code">🎁 ${c(`لدي كود`,`I have a code`)}</button>
       <button class="chip" type="button" data-up="x">${c(`لاحقاً`,`Later`)}</button>
-    </div></section>`,document.body.appendChild(o);let l=()=>o.remove();o.addEventListener(`click`,e=>{let r=e.target.closest(`[data-up]`);if(e.target===o)return l();if(!r||(l(),r.dataset.up===`x`))return;n(!0),t(`account`);let i=document.getElementById(`acc`);i&&(i.open=!0);let a=document.getElementById(r.dataset.up===`code`?`promoCode`:`accBuy`),s=a&&!a.classList.contains(`hidden`)?a:document.getElementById(`promoCode`);setTimeout(()=>{s?.scrollIntoView({block:`center`,behavior:`smooth`}),s instanceof HTMLInputElement&&s.focus()},350)})}export{l as showUpsell};
+    </div></section>`,document.body.appendChild(o);let l=()=>o.remove();o.addEventListener(`click`,n=>{let r=n.target.closest(`[data-up]`);if(n.target===o)return l();if(!r||(l(),r.dataset.up===`x`))return;e(!0),t(`account`);let i=document.getElementById(`acc`);i&&(i.open=!0);let a=document.getElementById(r.dataset.up===`code`?`promoCode`:`accBuy`),s=a&&!a.classList.contains(`hidden`)?a:document.getElementById(`promoCode`);setTimeout(()=>{s?.scrollIntoView({block:`center`,behavior:`smooth`}),s instanceof HTMLInputElement&&s.focus()},350)})}export{l as showUpsell};
