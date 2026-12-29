@@ -40,15 +40,19 @@
   gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
 })();
 </script>
-  <script type="module" crossorigin src="./assets/main-DUlSKvXz.js"></script>
+  <script type="module" crossorigin src="./assets/main-BOyMYO6P.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/gl-CQ1VO_Pu.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-BmuqkLQ9.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-BflEl0gh.css">
 </head>
 <body>
 <noscript><p style="color:#fff;padding:16px">ملكوت Malakoot: ساعة على خريطة جليسون السمتية القطبية (1892)، المستخدمة في الأمم المتحدة وإيكاو، مع مواقيت الصلاة والقبلة. تحتاج جافاسكربت. <a href="app/" style="color:#7fb6e6">صفحة التطبيق</a> · Malakoot: a clock on Gleason’s 1892 azimuthal polar map — used by the UN and ICAO — with prayer times and qibla (needs JavaScript). <a href="app/en/" style="color:#7fb6e6">App page</a></p></noscript>
-<main id="stage"><canvas id="gl"></canvas><canvas id="wind"></canvas><canvas id="face" aria-label="ساعة الخريطة"></canvas></main>
+<main id="stage"><canvas id="gl"></canvas><canvas id="wind"></canvas><div id="streets" class="streets-host hidden" aria-label="خريطة المدن والشوارع"></div><canvas id="face" aria-label="ساعة الخريطة"></canvas></main>
 <button id="qiblaBtn" class="fab qb hidden" title="بوصلة القبلة" aria-label="Qibla compass">🧭</button>
 <button id="skyModeBtn" class="fab sky-mode" type="button" title="رصد السماء" aria-label="رصد السماء">✦ <span data-en="Sky">السماء</span></button>
+<div id="streetBar" class="street-bar hidden" role="toolbar" aria-label="أدوات خريطة الشوارع">
+  <button id="streetThemeBtn" type="button" title="النمط الداكن / الفاتح">🌙 <span data-en="Dark">داكن</span></button>
+  <button id="streetExitBtn" type="button" title="العودة للخريطة المسطحة">🌍 <span data-en="Flat map">المسطحة</span></button>
+</div>
 <button id="zoomReset" class="fab zr hidden" title="العودة إلى عرض المملكة" aria-label="العودة إلى عرض المملكة">⤢</button>
 <button id="kioskExit" class="fab kx hidden" title="خروج من وضع العرض" aria-label="Exit kiosk">✕</button>
 <div id="offline" class="badge hidden" data-en="Offline — weather and zoom tiles unavailable">غير متصل — الطقس وصور التكبير غير متاحة</div>
@@ -127,7 +131,7 @@
   </div>
   <div class="row">
     <label class="lbl" data-en="Map style">نوع الخريطة</label>
-    <select id="style"><option value="0" data-en="Realistic (satellite)">واقعية (أقمار صناعية)</option><option value="1" data-en="Dark">داكنة</option><option value="2" data-en="Terrain">تضاريس</option></select>
+    <select id="style"><option value="0" data-en="Realistic (satellite)">واقعية (أقمار صناعية)</option><option value="1" data-en="Dark">داكنة</option><option value="2" data-en="Terrain">تضاريس</option><option value="3" data-en="Streets &amp; Cities (Light) · Pro">المدن والشوارع (فاتح) · Pro</option><option value="4" data-en="Streets &amp; Cities (Dark) · Pro">المدن والشوارع (داكن) · Pro</option></select>
   </div>
   <div class="row">
     <label class="lbl" data-en="Location">الموقع</label>
