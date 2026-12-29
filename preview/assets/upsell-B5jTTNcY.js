@@ -1,4 +1,4 @@
-import{S as e,i as t,r as n}from"./main-Bj8c7WaC.js";import{i as r,t as i}from"./native-pVgFZmGe.js";var a=`https://play.google.com/store/apps/details?id=info.malakoot.clock`,o=`https://apps.apple.com/app/id6840703412`,s=e=>`<div class="store-badges">
+import{S as e,i as t,r as n}from"./main-C1Xu1ZUI.js";import{i as r,t as i}from"./native-DgI6IbxX.js";var a=`https://play.google.com/store/apps/details?id=info.malakoot.clock`,o=`https://apps.apple.com/app/id6840703412`,s=e=>`<div class="store-badges">
   <p class="store-note">${e?`Malakoot Pro is available as an in-app purchase on the App Store and Google Play. Sign in with the same account in the app and on the web to unlock Pro everywhere. Promo codes and granted accounts still work.`:`ملكوت Pro متاح كشراء داخل التطبيق على App Store وGoogle Play. سجّل الدخول بنفس الحساب في التطبيق وعلى الويب لتفعيل Pro في كل مكان. أكواد الإهداء والحسابات الممنوحة ما زالت تعمل.`}</p>
   <div class="store-row">
     <a class="store-badge" href="${o}" rel="noopener" target="_blank">
