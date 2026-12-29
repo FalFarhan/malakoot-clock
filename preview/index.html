@@ -40,9 +40,9 @@
   gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
 })();
 </script>
-  <script type="module" crossorigin src="./assets/main-Da32Ln6d.js"></script>
+  <script type="module" crossorigin src="./assets/main-Bj8c7WaC.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/gl-CQ1VO_Pu.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-cxjWMBTK.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-ClqcjIFs.css">
 </head>
 <body>
 <noscript><p style="color:#fff;padding:16px">ملكوت Malakoot: ساعة على خريطة جليسون السمتية القطبية (1892)، المستخدمة في الأمم المتحدة وإيكاو، مع مواقيت الصلاة والقبلة. تحتاج جافاسكربت. <a href="app/" style="color:#7fb6e6">صفحة التطبيق</a> · Malakoot: a clock on Gleason’s 1892 azimuthal polar map — used by the UN and ICAO — with prayer times and qibla (needs JavaScript). <a href="app/en/" style="color:#7fb6e6">App page</a></p></noscript>
@@ -56,6 +56,9 @@
 <div id="legend" class="legend hidden"><div class="bar"></div><div class="ticks"><span>-40</span><span>-20</span><span>0</span><span>20</span><span>40°</span></div></div>
 <footer id="footer" class="footer"><span data-en="Intellectual property rights © 2027 Malakoot, Saudi Arabia (Ablaj)">الحقوق الملكية الفكرية تعود لشركة ملكوت 2027 السعودية (أبلج Ablaj)</span> · <a href="privacy.html" data-en="Privacy">الخصوصية</a> · <a href="about.html" data-en="About">حول</a> · <a href="app/" data-en="iPhone app">التطبيق</a> · <a href="pricing.html" data-en="Pricing">الأسعار</a> · <a href="refund.html" data-en="Refunds">الاسترداد</a> · <a href="terms.html" data-en="Terms">الشروط</a> · <a href="contact.html" data-en="Contact">تواصل</a> · <a href="delete-account.html" data-en="Delete account">حذف الحساب</a></footer>
 
+<button id="ringLayersBtn" class="fab rl hidden" type="button" title="طبقات الحلقة" aria-label="طبقات الحلقة" aria-expanded="false">◎</button>
+<div id="ringLayersPop" class="rl-pop glass hidden" role="dialog" aria-label="طبقات الحلقة"></div>
+<div id="metonicInfo" class="rl-pop glass hidden" role="dialog" aria-label="الدورة الميتونية"></div>
 <button id="menuBtn" class="fab" title="الإعدادات" aria-label="الإعدادات">☰</button>
 <div id="searchWrap" class="search-wrap">
   <div class="search glass" role="search">
@@ -158,6 +161,13 @@
       <label><input type="checkbox" id="kMonths" checked /> <span data-en="Months">الأشهر الميلادية</span></label>
       <label><input type="checkbox" id="kZodiac" checked /> <span data-en="Zodiac">البروج</span></label>
       <label><input type="checkbox" id="kPointer" checked /> <span data-en="Sun pointer">مؤشر الشمس</span></label>
+    </div>
+    <div class="sub rl-sub" id="ringLayersSub">
+      <span class="rl-title" data-en="New ring layers (v2)">طبقات الحلقة الجديدة</span> <span class="pro">Pro</span>
+      <label><input type="checkbox" id="rlHours" /> <span data-en="24 Arabic hour names (seasonal)">أسماء الساعات العربية الـ٢٤ (زمانية)</span></label>
+      <label><input type="checkbox" id="rlSeasons" /> <span data-en="Arabic seasons (countdowns)">المواسم العربية (العدّاد)</span></label>
+      <label><input type="checkbox" id="rlMetonic" /> <span data-en="Metonic cycle (19 years)">الدورة الميتونية (١٩ سنة)</span></label>
+      <label><input type="checkbox" id="rlLeap" /> <span data-en="Leap years (Gregorian &amp; Hijri)">السنوات الكبيسة (ميلادي وهجري)</span></label>
     </div>
     <label><input type="checkbox" id="kHijriRing" /> <span data-en="Hijri months ring (Umm al-Qura)">حلقة الأشهر الهجرية (أم القرى)</span></label>
     <label><input type="checkbox" id="tQibla" checked /> <span data-en="Qibla line (straight on the map, with degree)">خط القبلة (مستقيم على الخريطة مع الدرجة)</span></label>
