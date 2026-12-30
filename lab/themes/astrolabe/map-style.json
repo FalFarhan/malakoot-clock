@@ -1,0 +1,84 @@
+{
+  "id": "astrolabe",
+  "nameAr": "الأسطرلاب العربي المسطح",
+  "nameEn": "Flat Arabic Astrolabe",
+  "canvasSize": 2048,
+  "mapRadius": 600,
+  "ringRadii": {
+    "inner": 600,
+    "labelsInner": 610,
+    "labelsOuter": 768,
+    "frameInner": 792,
+    "frameOuter": 932
+  },
+  "background": "#0A0806",
+  "land": {
+    "fill": "#9A6842",
+    "texture": "land-texture.png",
+    "textureScale": 1.0,
+    "blendMode": "overlay",
+    "textureOpacity": 0.92,
+    "reliefStrength": 0.35
+  },
+  "sea": {
+    "fill": "#221B15",
+    "texture": "sea-texture.png",
+    "textureScale": 1.0,
+    "blendMode": "multiply",
+    "textureOpacity": 0.95
+  },
+  "coastline": {
+    "color": "#E5B974",
+    "width": 1.6,
+    "opacity": 0.85
+  },
+  "countryBorders": {
+    "color": "#D4A05A",
+    "width": 0.9,
+    "opacity": 0.45
+  },
+  "labels": {
+    "fontFamily": "Al-Awwal",
+    "fontFile": "Al-Awwal-Bold.ttf",
+    "color": "#F5D9A6",
+    "haloColor": "#1A1109",
+    "haloWidth": 2.5,
+    "emboss": {
+      "dx": 1,
+      "dy": 1.5,
+      "color": "rgba(18,10,4,0.85)"
+    }
+  },
+  "ringLabels": {
+    "color": "#E6C994",
+    "tickColor": "#C49758",
+    "readoutColor": "#F7E6C4",
+    "readoutSubColor": "#D5B582",
+    "fontFamily": "Saudi",
+    "fontFile": "Saudi-Bold.ttf",
+    "infoFontFamily": "Al-Awwal",
+    "infoFontFile": "Al-Awwal-Bold.ttf"
+  },
+  "nightOverlay": {
+    "tint": "#0C0906",
+    "opacity": 0.48,
+    "blendMode": "multiply"
+  },
+  "layers": [
+    "center-ornament.png",
+    "ring.png",
+    "frame-outer.png"
+  ],
+  "sunMoon": {
+    "sun": "sun-moon/sun.png",
+    "sunGlow": "sun-moon/sun-glow.png",
+    "moon": "sun-moon/moon.png",
+    "moonShadow": "sun-moon/moon-shadow.png"
+  },
+  "ringFont": "Saudi",
+  "ringFontFile": "fonts/Saudi-Bold.ttf",
+  "labelFont": "Al-Awwal",
+  "labelFontFile": "fonts/Al-Awwal-Bold.ttf",
+  "infoFont": "Al-Awwal",
+  "infoFontFile": "fonts/Al-Awwal-Bold.ttf"
+}
