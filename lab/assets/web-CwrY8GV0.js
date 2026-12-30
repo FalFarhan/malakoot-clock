@@ -1,1 +1,0 @@
-import{m as e}from"./main-Dsk0xrk6.js";var t=class extends e{async requestReview(){throw this.unimplemented(`Not implemented on web.`)}};export{t as InAppReviewWeb};
