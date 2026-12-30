@@ -40,8 +40,9 @@ void main(){
     if (pq.x > 0. && pq.x < 1. && pq.y > 0. && pq.y < 1.) {
       vec4 pd = texture2D(uDayP, pq);
       pin = pd.a;
+      float isHiSat = 1. - smoothstep(2.0, 5.5, uPatch.z);
       float mx = max(pd.r, max(pd.g, pd.b));
-      float oP = 1. - smoothstep(0.10, 0.17, mx);   // Blue Marble's flat dark ocean (and dark coastal transition pixels)
+      float oP = (1. - smoothstep(0.10, 0.17, mx)) * (1. - isHiSat);
       day = mix(day, pd.rgb * mix(1.08, 1., oP), pin);
       ocean = mix(ocean, oP, pin);
       if (uNPatchOn > 0.5) { vec4 pn = texture2D(uNightP, pq); pin = pin + 2. * pn.a; }
@@ -86,11 +87,12 @@ void main(){
     vec2 pq = vec2(mod(ld - uPatch.x + 720., 360.) / uPatch.z, (uPatch.y - la) / uPatch.w);
     vec4 pn = texture2D(uNightP, pq); lights = mix(lights, pn.rgb, pn.a);
   }
+  float isHiCity = uPatchOn * (1. - smoothstep(2.0, 5.5, uPatch.z)) * smoothstep(0.2, 0.8, pin);
   float nightAmt = smoothstep(-1., -10., alt);
-  vec3 col = base * (1. - dk * 1.12);
+  vec3 col = base * (1. - dk * mix(1.12, 0.42, isHiCity));
   vec3 nightC = lights * vec3(1.05, .95, .85) * 1.15;
   if (uStyle > 0.5 && uStyle < 1.5) nightC = vec3(dot(lights, vec3(.6, .4, 0.))) * vec3(1., .85, .6) * 1.3;
-  col = max(col, mix(col, nightC, nightAmt * .9));
+  col = max(col, mix(col, nightC, nightAmt * .9 * (1. - isHiCity)));
   // faint moonlight on the night side
   float malt = dot(uMoon, up);
   col += vec3(.02, .03, .06) * max(malt, 0.) * uMoonFrac * nightAmt;
