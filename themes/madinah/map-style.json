@@ -1,0 +1,86 @@
+{
+  "id": "madinah-clock",
+  "nameAr": "الساعة النبوية (التوقيت الغروبي)",
+  "nameEn": "Prophet's Mosque Clock (Ghurubi Sunset Time)",
+  "canvasSize": 2048,
+  "mapRadius": 600,
+  "ringRadii": {
+    "inner": 600,
+    "labelsInner": 610,
+    "labelsOuter": 768,
+    "frameInner": 792,
+    "enamelOuter": 852,
+    "frameOuter": 940
+  },
+  "background": "#080D0B",
+  "land": {
+    "fill": "#F3EBD8",
+    "texture": "land-texture.png",
+    "textureScale": 1.0,
+    "blendMode": "normal",
+    "textureOpacity": 0.95,
+    "reliefStrength": 0.16
+  },
+  "sea": {
+    "fill": "#D2CCC0",
+    "texture": "sea-texture.png",
+    "textureScale": 1.0,
+    "blendMode": "normal",
+    "textureOpacity": 0.92
+  },
+  "coastline": {
+    "color": "#1E1A16",
+    "width": 1.5,
+    "opacity": 0.88
+  },
+  "countryBorders": {
+    "color": "#5C5246",
+    "width": 0.8,
+    "opacity": 0.48
+  },
+  "labels": {
+    "fontFamily": "Saudi",
+    "fontFile": "Saudi-Bold.ttf",
+    "color": "#161310",
+    "haloColor": "#F6F0E0",
+    "haloWidth": 2.5,
+    "emboss": {
+      "dx": 0,
+      "dy": 0,
+      "color": "rgba(255,250,240,0.6)"
+    }
+  },
+  "ringLabels": {
+    "color": "#E8C46E",
+    "tickColor": "#5E4B24",
+    "readoutColor": "#141210",
+    "readoutSubColor": "#1B5E3A",
+    "fontFamily": "Saudi",
+    "fontFile": "Saudi-Bold.ttf",
+    "infoFontFamily": "Saudi",
+    "infoFontFile": "Saudi-Bold.ttf",
+    "bandColor": "#083E2A"
+  },
+  "nightOverlay": {
+    "tint": "#0C1812",
+    "opacity": 0.34,
+    "blendMode": "multiply"
+  },
+  "layers": [
+    "center-ornament.png",
+    "ring.png",
+    "frame-outer.png"
+  ],
+  "sunMoon": {
+    "sun": "sun-moon/sun.png",
+    "sunGlow": "sun-moon/sun-glow.png",
+    "moon": "sun-moon/moon.png",
+    "moonShadow": "sun-moon/moon-shadow.png"
+  },
+  "ringFont": "Saudi",
+  "ringFontFile": "fonts/Saudi-Bold.ttf",
+  "labelFont": "Saudi",
+  "labelFontFile": "fonts/Saudi-Bold.ttf",
+  "infoFont": "Saudi",
+  "infoFontFile": "fonts/Saudi-Bold.ttf"
+}

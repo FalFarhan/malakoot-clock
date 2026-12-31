@@ -1,0 +1,103 @@
+{
+  "id": "harun-water-clock",
+  "nameAr": "ساعة هارون الرشيد المائية",
+  "nameEn": "Harun al-Rashid Water Clock (Baghdad 807)",
+  "canvasSize": 2048,
+  "mapRadius": 600,
+  "ringRadii": {
+    "inner": 600,
+    "labelsInner": 610,
+    "labelsOuter": 768,
+    "channelInner": 770,
+    "channelOuter": 792,
+    "frameInner": 792,
+    "frameOuter": 948
+  },
+  "background": "#070605",
+  "land": {
+    "fill": "#C89B3C",
+    "texture": "land-texture.png",
+    "textureScale": 1.0,
+    "blendMode": "normal",
+    "textureOpacity": 0.9,
+    "reliefStrength": 0.28
+  },
+  "sea": {
+    "fill": "#0D0C0B",
+    "texture": "sea-texture.png",
+    "textureScale": 1.0,
+    "blendMode": "normal",
+    "textureOpacity": 0.95
+  },
+  "coastline": {
+    "color": "#F5D782",
+    "width": 1.8,
+    "opacity": 0.92
+  },
+  "countryBorders": {
+    "color": "#7A5518",
+    "width": 1.0,
+    "opacity": 0.55
+  },
+  "labels": {
+    "fontFamily": "Al-Awwal",
+    "fontFile": "Al-Awwal-Bold.ttf",
+    "color": "#FFF2CC",
+    "haloColor": "#140D04",
+    "haloWidth": 3.0,
+    "emboss": {
+      "dx": 1,
+      "dy": 1.5,
+      "color": "rgba(12,8,2,0.90)"
+    }
+  },
+  "ringLabels": {
+    "color": "#EAD296",
+    "tickColor": "#C89B3C",
+    "readoutColor": "#FFF5DA",
+    "readoutSubColor": "#DEC27E",
+    "fontFamily": "Saudi",
+    "fontFile": "Saudi-Bold.ttf",
+    "infoFontFamily": "Al-Awwal",
+    "infoFontFile": "Al-Awwal-Bold.ttf"
+  },
+  "nightOverlay": {
+    "tint": "#060504",
+    "opacity": 0.52,
+    "blendMode": "multiply"
+  },
+  "layers": [
+    "center-ornament.png",
+    "gears/",
+    "ring.png",
+    "channel.png",
+    "balls/balls-all.png",
+    "frame-outer-nodoors.png",
+    "doors/"
+  ],
+  "sunMoon": {
+    "sun": "sun-moon/sun.png",
+    "sunGlow": "sun-moon/sun-glow.png",
+    "moon": "sun-moon/moon.png",
+    "moonShadow": "sun-moon/moon-shadow.png"
+  },
+  "ringFont": "Saudi",
+  "ringFontFile": "fonts/Saudi-Bold.ttf",
+  "labelFont": "Al-Awwal",
+  "labelFontFile": "fonts/Al-Awwal-Bold.ttf",
+  "infoFont": "Al-Awwal",
+  "infoFontFile": "fonts/Al-Awwal-Bold.ttf",
+  "gears": {
+    "directory": "gears/",
+    "files": [
+      "gears/gear-01.png",
+      "gears/gear-02.png",
+      "gears/gear-03.png",
+      "gears/gear-04.png",
+      "gears/gear-05.png",
+      "gears/gear-06.png",
+      "gears/gear-07.png"
+    ],
+    "note": "Each gear PNG is square and centred on its rotation axis. See LAYERS.md."
+  }
+}
