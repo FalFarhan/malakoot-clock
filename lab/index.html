@@ -41,16 +41,25 @@
   gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
 })();
 </script>
-  <script type="module" crossorigin src="/lab/assets/main-CkbdpBI6.js"></script>
+  <script type="module" crossorigin src="/lab/assets/main-CUwWsKbE.js"></script>
   <link rel="modulepreload" crossorigin href="/lab/assets/gl-BpC_IWG6.js">
-  <link rel="stylesheet" crossorigin href="/lab/assets/main-DuKegCIy.css">
+  <link rel="stylesheet" crossorigin href="/lab/assets/main-D14opJvP.css">
 </head>
 <body>
 <noscript><p style="color:#fff;padding:16px">ملكوت Malakoot: ساعة على خريطة جليسون السمتية القطبية (1892)، المستخدمة في الأمم المتحدة وإيكاو، مع مواقيت الصلاة والقبلة. تحتاج جافاسكربت. <a href="app/" style="color:#7fb6e6">صفحة التطبيق</a> · Malakoot: a clock on Gleason’s 1892 azimuthal polar map — used by the UN and ICAO — with prayer times and qibla (needs JavaScript). <a href="app/en/" style="color:#7fb6e6">App page</a></p></noscript>
+<svg id="lgFilterDefs" width="0" height="0" style="position:fixed;width:0;height:0;pointer-events:none" aria-hidden="true">
+  <defs>
+    <filter id="lgRefract" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.018" numOctaves="2" seed="7" result="noise" />
+      <feGaussianBlur in="noise" stdDeviation="2.4" result="smoothNoise" />
+      <feDisplacementMap in="SourceGraphic" in2="smoothNoise" scale="11" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </defs>
+</svg>
 <main id="stage"><canvas id="gl"></canvas><canvas id="wind"></canvas><div id="streets" class="streets-host hidden" aria-label="خريطة المدن والشوارع"></div><canvas id="face" aria-label="ساعة الخريطة"></canvas></main>
 <button id="qiblaBtn" class="fab qb hidden" title="بوصلة القبلة" aria-label="Qibla compass">🧭</button>
-<button id="skyModeBtn" class="fab sky-mode" type="button" title="رصد السماء" aria-label="رصد السماء"><img class="btn-nb-ic" src="ui/icon-sky.webp" alt="" width="20" height="20" /> <span data-en="Sky">السماء</span></button>
-<button id="fly3dBtn" class="fab fly3d-mode" type="button" title="تحليق ثلاثي الأبعاد" aria-label="تحليق ثلاثي الأبعاد"><img class="btn-nb-ic" src="ui/icon-fly3d.webp" alt="" width="20" height="20" /> <span data-en="3D Fly">تحليق ثلاثي الأبعاد</span></button>
+<button id="skyModeBtn" class="fab sky-mode" type="button" title="رصد السماء" aria-label="رصد السماء"><img class="btn-nb-ic" src="ui/icon-sky.webp" alt="" width="24" height="24" /></button>
+<button id="fly3dBtn" class="fab fly3d-mode" type="button" title="تحليق ثلاثي الأبعاد" aria-label="تحليق ثلاثي الأبعاد"><img class="btn-nb-ic" src="ui/icon-fly3d.webp" alt="" width="24" height="24" /></button>
 <div id="streetBar" class="street-bar hidden" role="toolbar" aria-label="أدوات خريطة الشوارع">
   <button id="streetThemeBtn" type="button" title="النمط الداكن / الفاتح">🌙 <span data-en="Dark">داكن</span></button>
   <button id="streetExitBtn" type="button" title="العودة للخريطة المسطحة">🌍 <span data-en="Flat map">المسطحة</span></button>
