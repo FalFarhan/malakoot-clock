@@ -3,15 +3,11 @@
 <head>
 <meta name="robots" content="noindex, nofollow" /><style>#previewBadge{display:none!important}#labBadge{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 2px);left:50%;transform:translateX(-50%);z-index:2147483647;pointer-events:none;background:#6d28d9;color:#fff;border:1px solid #ddd6fe;border-radius:999px;padding:1px 9px;font:700 9.5px/1.4 system-ui,sans-serif;white-space:nowrap;opacity:.92}body:has(#labBadge) #footer{bottom:calc(22px + env(safe-area-inset-bottom,0px))}body:has(#labBadge) .sky-bar{bottom:calc(26px + env(safe-area-inset-bottom,0px))}body:has(#labBadge) #fly3dOverlay [data-fly="bot"]{bottom:24px!important}body:has(#wxSheetWrap) #labBadge{opacity:0}</style>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
 <meta name="theme-color" content="#000000" />
 <link rel="icon" href="icon-192.png" />
 <title>الصفحة غير موجودة — ساعة الأرض</title>
-<style>
-body { margin: 0; background: #f6f7f9; color: #22262d; font: 16px/1.75 "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif; }
-main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
-a { color: #1f5f86; } nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: .95em; margin-bottom: 18px; }
-</style>
+<link rel="stylesheet" href="legal.css" />
 <script>
 (function () {
   var path = location.pathname.replace(/\/+$/, '');
@@ -25,15 +21,20 @@ a { color: #1f5f86; } nav { display: flex; gap: 14px; flex-wrap: wrap; font-size
 })();
 </script>
 </head>
-<body><main>
-<nav>
-  <a href="./">ساعة الأرض / Earth Clock</a>
+<body>
+<header class="lg-topbar" role="banner">
+  <a href="./" class="lg-back lang-ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg><span>العودة إلى الساعة</span></a>
+  <a href="./" class="lg-back lang-en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg><span>Back to clock</span></a>
+</header>
+<main>
+<nav class="lg-nav">
   <a href="pricing.html">الأسعار / Pricing</a>
   <a href="refund.html">الاسترداد / Refunds</a>
   <a href="terms.html">الشروط / Terms</a>
   <a href="contact.html">تواصل / Contact</a>
   <a href="privacy.html">الخصوصية / Privacy</a>
 </nav>
+<div class="lg-404-card">
 <p lang="ar">هذه الصفحة غير موجودة. يمكنك العودة إلى <a href="./">ساعة الأرض</a>، أو زيارة <a href="contact.html">صفحة التواصل</a>.</p>
 <p lang="en">This page was not found. You can return to the <a href="./">Earth Clock</a> or open the <a href="contact.html">contact page</a>.</p>
-</main><div id="labBadge" dir="rtl">نسخة أنتي جرافيتي · Lab</div></body></html>
+</div></main><div id="labBadge" dir="rtl">نسخة أنتي جرافيتي · Lab</div></body></html>

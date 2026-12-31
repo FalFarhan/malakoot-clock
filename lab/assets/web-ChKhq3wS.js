@@ -1,1 +1,0 @@
-import{m as e}from"./main-zd70xKom.js";var t=class extends e{async requestReview(){throw this.unimplemented(`Not implemented on web.`)}};export{t as InAppReviewWeb};
